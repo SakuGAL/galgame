@@ -100,4 +100,4 @@ wafu：https://wafuwafu.com/
 
 梓澪の妙妙屋：https://zi0.cc/
 
-SakuGAL：https://sakugal.com/
+SakuGAL：https://game.sakugal.one/
